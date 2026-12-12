@@ -1,0 +1,30 @@
+# Nyckel och miljö (får aldrig delas)
+teknik/lseg-data.config.json
+teknik/.venv/
+teknik/__pycache__/
+__pycache__/
+.DS_Store
+
+# LSEG-data och allt som innehåller den (LSEG:s villkor tillåter inte vidarespridning)
+teknik/data/
+1_data/DATA.xlsx
+teknik/mellanresultat/
+3_resultat/
+5_uppsats/RESULTATRAPPORT.html
+5_uppsats/*.pdf
+5_uppsats/figurer/
+teknik/publicera/
+teknik/pit_underlag/isin_ric.csv
+teknik/pit_underlag/saknad_utdelning.csv
+teknik/logs/
+LÄS_MIG_FÖRST.pdf
+
+# Arkiv och kopior från tidigare körningar
+teknik/arkiv_*/
+
+# Upphovsrättsskyddade källdokument (länkas i README i stället)
+4_kallor/pwc/
+
+# Inför publicering: lägg också till raden nedan och kör
+#   git rm --cached 1_data/kallor_ifyllda.csv
+# 1_data/kallor_ifyllda.csv
